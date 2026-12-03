@@ -1,0 +1,13 @@
+# Quantum Detuning Coding
+
+> Fixed-error quantum coding over a single block with an unknown relative phase and constant frequency offset.
+
+- [Overview](README.md): Principal scaling, exact Gaussian crossover range, and commands.
+- [Operational model](science/model.md): Known slot labels, all carriers charged, Gaussian averaging versus bounded minimax, and the maximally entangled fidelity convention.
+- [Coding theorem](science/coding.md): Uniform two-sided scaling, arbitrary CPTP converse, and exact zero-error optimum.
+- [Critical Gaussian scale](science/crossover.md): Spectral bound and an attaining weighted multi-sector encoder below the stated fidelity threshold. The higher-fidelity constant remains open.
+- [Reversible circuit](science/circuit.md): Polynomial-size rank and unrank implementation for the band code.
+- [Watrous bridge](learning/anchor-and-bridge.md): Educational starting point and four-slot example.
+- [Milestones](learning/milestones.md): Learning and proof sequence.
+- [Related work](references/RELATED_WORK.md): External primary sources and companion research.
+- [Verification](verification/README.md): Finite checks and what they establish.
