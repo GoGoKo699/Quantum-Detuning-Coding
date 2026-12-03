@@ -8,7 +8,7 @@ An encoder maps an $`M`$-dimensional logical input to the $`n`$ carriers. A deco
 
 We consider two criteria. The Gaussian criterion averages fidelity over a uniform $`\theta`$ and an independent Gaussian $`\omega`$ with mean zero and standard deviation $`\sigma`$. The bounded criterion requires fidelity uniformly over all $`\theta`$ and all $`|\omega|\le \sigma`$. Let $`M^{\mathrm G}_\varepsilon(n,\sigma)`$ and $`M^{\mathrm B}_\varepsilon(n,\sigma)`$ denote the largest dimensions at fidelity at least $`1-\varepsilon`$ under these criteria.
 
-**Theorem.** Fix $`0<\varepsilon<1`$. For either criterion and every $`\sigma\ge0`$,
+**Theorem.** Fix $`0\lt \varepsilon\lt 1`$. For either criterion and every $`\sigma\ge0`$,
 ```math
 M^{\mathrm G}_\varepsilon(n,\sigma),\ M^{\mathrm B}_\varepsilon(n,\sigma)
 =
@@ -24,7 +24,7 @@ n-\log_2 M_\varepsilon(n,\sigma)
 ```
 The construction meets the same fidelity guarantee for every logical input purified by an arbitrary reference. The converse needs only the maximally entangled test.
 
-At zero error, any $`\sigma>0`$ gives
+At zero error, any $`\sigma\gt 0`$ gives
 ```math
 M^{\mathrm G}_0(n,\sigma)=M^{\mathrm B}_0(n,\sigma)
 =\max_{w,s} d_{w,s}
@@ -38,7 +38,7 @@ For a binary string $`x`$ put $`W(x)=\sum_j x_j`$ and $`S(x)=\sum_j jx_j`$. The 
 ```math
 d_{w,s}=\#\{x: W(x)=w,\ S(x)=s\},\qquad d_w=\binom{n}{w}.
 ```
-If $`W=w`$, the occupied slots form a uniformly sampled $`w`$-subset of $`\{1,\ldots,n\}`$. Its position sum has mean $`\mu_w=w(n+1)/2`$ and variance $`V_w=w(n-w)(n+1)/12`$. If the occupied positions are $`j_1<\cdots<j_w`$, then $`\sum_i(j_i-i)`$ counts zeros preceding ones, a two-letter inversion statistic after choosing the appropriate order for the letters. It is $`S-w(w+1)/2`$. The local limit theorem for the Mahonian distribution on words gives, uniformly for $`n/3\le w\le 2n/3`$ and integer $`s`$,
+If $`W=w`$, the occupied slots form a uniformly sampled $`w`$-subset of $`\{1,\ldots,n\}`$. Its position sum has mean $`\mu_w=w(n+1)/2`$ and variance $`V_w=w(n-w)(n+1)/12`$. If the occupied positions are $`j_1\lt \cdots\lt j_w`$, then $`\sum_i(j_i-i)`$ counts zeros preceding ones, a two-letter inversion statistic after choosing the appropriate order for the letters. It is $`S-w(w+1)/2`$. The local limit theorem for the Mahonian distribution on words gives, uniformly for $`n/3\le w\le 2n/3`$ and integer $`s`$,
 ```math
 \frac{d_{w,s}}{d_w}
 =
@@ -48,9 +48,9 @@ If $`W=w`$, the occupied slots form a uniformly sampled $`w`$-subset of $`\{1,\l
 ```
 This is the binary specialization of Canfield, Janson, and Zeilberger, Theorem 5.5. [Primary paper](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimPDF/mahonAug12a.pdf)
 
-Two consequences will be used. For all $`w,s`$, $`d_{w,s}\le C2^n n^{-2}`$. In the central range, this follows from the local limit theorem and $`\max_w d_w=O(2^n n^{-1/2})`$. Outside the central range the binomial tail gives $`d_{w,s}\le d_w\le 2^n e^{-cn}`$. At $`w=\lfloor n/2\rfloor`$ every integer $`s`$ in $`|s-\mu_w|\le c_0n^{3/2}`$ has $`d_{w,s}\ge c_1 2^n n^{-2}`$ for any fixed $`c_0>0`$ and sufficiently large $`n`$, with $`c_1>0`$ depending on $`c_0`$.
+Two consequences will be used. For all $`w,s`$, $`d_{w,s}\le C2^n n^{-2}`$. In the central range, this follows from the local limit theorem and $`\max_w d_w=O(2^n n^{-1/2})`$. Outside the central range the binomial tail gives $`d_{w,s}\le d_w\le 2^n e^{-cn}`$. At $`w=\lfloor n/2\rfloor`$ every integer $`s`$ in $`|s-\mu_w|\le c_0n^{3/2}`$ has $`d_{w,s}\ge c_1 2^n n^{-2}`$ for any fixed $`c_0\gt 0`$ and sufficiently large $`n`$, with $`c_1\gt 0`$ depending on $`c_0`$.
 
-The same estimates give the largest joint sector to leading order. Weights with $`|w-n/2|>n^{2/3}`$ contribute at most $`2^n e^{-c n^{1/3}}`$. Inside this window, $`V_w\sim n^3/48`$ uniformly and $`d_w\le \binom{n}{\lfloor n/2\rfloor}`$. The local limit upper bound follows by replacing its exponential by one. Take $`w=\lfloor n/2\rfloor`$ and $`s`$ a nearest integer to $`\mu_w`$ for the matching lower bound. Multiplying the central binomial asymptotic by $`(2\pi n^3/48)^{-1/2}`$ gives the displayed constant.
+The same estimates give the largest joint sector to leading order. Weights with $`|w-n/2|\gt n^{2/3}`$ contribute at most $`2^n e^{-c n^{1/3}}`$. Inside this window, $`V_w\sim n^3/48`$ uniformly and $`d_w\le \binom{n}{\lfloor n/2\rfloor}`$. The local limit upper bound follows by replacing its exponential by one. Take $`w=\lfloor n/2\rfloor`$ and $`s`$ a nearest integer to $`\mu_w`$ for the matching lower bound. Multiplying the central binomial asymptotic by $`(2\pi n^3/48)^{-1/2}`$ gives the displayed constant.
 
 ## The code
 
@@ -58,9 +58,9 @@ Set $`w=\lfloor n/2\rfloor`$. Take consecutive integer position sums centered as
 ```math
 L=\max\left\{1,\left\lfloor \min\{c_0 n^{3/2},\,1+\sqrt{2\varepsilon}/\sigma\}\right\rfloor\right\},
 ```
-with a fixed sufficiently small $`c_0>0`$ and the usual infinite-width convention at $`\sigma=0`$. Use every weight-$`w`$ binary word in that interval. Encode by mapping distinct logical basis states to the corresponding words. The channel preserves their span. Decode with the inverse isometry on this span, extended to a trace-preserving map on all received states. Arbitrary powers of two can be accommodated by retaining an initial segment of the word list, at most halving its dimension when converting the result to a whole number of logical qubits.
+with a fixed sufficiently small $`c_0\gt 0`$ and the usual infinite-width convention at $`\sigma=0`$. Use every weight-$`w`$ binary word in that interval. Encode by mapping distinct logical basis states to the corresponding words. The channel preserves their span. Decode with the inverse isometry on this span, extended to a trace-preserving map on all received states. Arbitrary powers of two can be accommodated by retaining an initial segment of the word list, at most halving its dimension when converting the result to a whole number of logical qubits.
 
-The common phase acts as a scalar on all codewords. For any two of them, $`|S(x)-S(y)|\le L-1`$. If $`\sigma>0`$, the choice of $`L`$ ensures $`\sigma|S(x)-S(y)|\le\sqrt{2\varepsilon}`$. Under the bounded criterion, the real part of the coherence factor $`e^{i\omega(S(x)-S(y))}`$ is at least $`1-\varepsilon`$ by $`\cos t\ge1-t^2/2`$. Averaging over a mean-zero Gaussian of variance $`\sigma^2`$ gives the same estimate from the cosine inequality. For $`\sigma=0`$ every factor is one.
+The common phase acts as a scalar on all codewords. For any two of them, $`|S(x)-S(y)|\le L-1`$. If $`\sigma\gt 0`$, the choice of $`L`$ ensures $`\sigma|S(x)-S(y)|\le\sqrt{2\varepsilon}`$. Under the bounded criterion, the real part of the coherence factor $`e^{i\omega(S(x)-S(y))}`$ is at least $`1-\varepsilon`$ by $`\cos t\ge1-t^2/2`$. Averaging over a mean-zero Gaussian of variance $`\sigma^2`$ gives the same estimate from the cosine inequality. For $`\sigma=0`$ every factor is one.
 
 For any purified logical input let $`p_x`$ be its populations in the codeword basis. The entanglement fidelity after reversing the encoding is the sum of the coherence factors weighted by $`p_xp_y`$. Because the real parts are at least $`1-\varepsilon`$, the fidelity is at least $`1-\varepsilon`$. The central shell estimate and the definition of $`L`$ now give the lower bound uniformly in $`\sigma`$. The case of finitely many small $`n`$ can be absorbed into the comparison constants.
 
@@ -87,7 +87,7 @@ For the Gaussian model, the uniform common phase resolves the charge blocks and
 G_{xy}=\boldsymbol 1_{\{W(x)=W(y)\}}
         \exp[-\sigma^2(S(x)-S(y))^2/2].
 ```
-This is entrywise nonnegative. Any row of $`G`$ is bounded in sum by $`d_{W(x)}`$ since its entries are at most one. If $`\sigma>0`$, the uniform bound on $`d_{w,s}`$ gives a second estimate,
+This is entrywise nonnegative. Any row of $`G`$ is bounded in sum by $`d_{W(x)}`$ since its entries are at most one. If $`\sigma\gt 0`$, the uniform bound on $`d_{w,s}`$ gives a second estimate,
 ```math
 \sum_y G_{xy}
 \le C 2^n n^{-2}\sum_{r\in\mathbb Z}e^{-\sigma^2r^2/2}
@@ -95,7 +95,7 @@ This is entrywise nonnegative. Any row of $`G`$ is bounded in sum by $`d_{W(x)}`
 ```
 where the last inequality follows by comparing the positive-index sum with a Gaussian integral. The maximum row sum bounds $`\lambda_{\max}(G)`$. Combining both row estimates and dividing by $`1-\varepsilon`$ gives the claimed converse.
 
-A code that works uniformly in the bounded model also succeeds on each probability mixture supported within that model, because overlap with $`\Phi_M`$ is linear in the decoded state. For $`\sigma>0`$ use a uniform common phase and draw $`\omega`$ as the sum of two independent uniforms on $`[-\sigma/2,\sigma/2]`$. This is supported in $`[-\sigma,\sigma]`$ and gives the nonnegative Gram entries
+A code that works uniformly in the bounded model also succeeds on each probability mixture supported within that model, because overlap with $`\Phi_M`$ is linear in the decoded state. For $`\sigma\gt 0`$ use a uniform common phase and draw $`\omega`$ as the sum of two independent uniforms on $`[-\sigma/2,\sigma/2]`$. This is supported in $`[-\sigma,\sigma]`$ and gives the nonnegative Gram entries
 ```math
 G_{xy}=\boldsymbol 1_{\{W(x)=W(y)\}}
        \mathrm{sinc}^2\!\bigl(\sigma(S(x)-S(y))/2\bigr),
