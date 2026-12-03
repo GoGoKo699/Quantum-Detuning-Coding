@@ -7,6 +7,7 @@
 - [Coding theorem](science/coding.md): Uniform two-sided scaling, arbitrary CPTP converse, and exact zero-error optimum.
 - [Critical Gaussian scale](science/crossover.md): Spectral bound and an attaining weighted multi-sector encoder below the stated fidelity threshold. The higher-fidelity constant remains open.
 - [Reversible circuit](science/circuit.md): Polynomial-size rank and unrank implementation for the band code.
+- [Affine Kerr application](science/affine_kerr_application.md) applies exact joint-moment cancellation to the five-call Kerr estimation threshold and links the sister proof.
 - [Watrous bridge](learning/anchor-and-bridge.md): Educational starting point and four-slot example.
 - [Milestones](learning/milestones.md): Learning and proof sequence.
 - [Related work](references/RELATED_WORK.md): External primary sources and companion research.

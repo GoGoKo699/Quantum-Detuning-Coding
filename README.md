@@ -18,6 +18,10 @@ The bound holds for Gaussian detuning and for worst-case detuning bounded by the
 
 At the Gaussian scale $`\sigma=a n^{-3/2}`$, the optimal dimension divided by the middle-weight dimension converges to $`\Lambda(a)/\tau`$ for target entanglement fidelity $`0<\tau\le\Lambda(a)`$, where $`\Lambda(a)=2/(1+\sqrt{1+a^2/12})`$. A weighted encoder uses several distinguishable Hamming-weight sectors to reach the converse. The exact constant above that fidelity threshold remains open.
 
+## Sister project
+
+The same two conserved occupation moments cancel affine phase drift in a train of Kerr queries. [Kerr Phase Query Thresholds](https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/main/science/affine_phase_drift.md) uses this cancellation to estimate the nonlinear phase with five forward calls. The [Kerr application](science/affine_kerr_application.md) shows how the qubit constraints transfer to the optical experiment.
+
 ## Read and reproduce
 
 - [Single-block model](science/model.md) and [science map](science/README.md)
