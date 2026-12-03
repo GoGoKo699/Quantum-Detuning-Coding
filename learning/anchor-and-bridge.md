@@ -36,3 +36,7 @@ Around the middle weight, there are of order $`2^n/\sqrt n`$ strings. Their posi
 A code can use encodings far more general than selecting basis strings. The converse starts from an arbitrary encoded state kept with a reference and bounds the trace norm after partial transpose of that reference. The transpose commutes with all decoding on the received system. Trace-norm contraction and the partial transpose of the maximally entangled target then bound the fidelity of every decoder. The [coding proof](../science/coding.md) connects this quantity to the Schur matrix; the [critical regime](../science/crossover.md) evaluates its Gaussian-kernel limit.
 
 The manuscript supplies the channel, fidelity and norm vocabulary. The research account develops the weighted-string counting, the exact-correction argument, the arbitrary-code converse for this channel and the finite-block asymptotics. Continue through the [milestone map](milestones.md).
+
+## From exact cancellation to estimation
+
+Replace the binary slot labels by nonnegative photon occupations. Fix their total and time moment as in the four-slot qubit example. The affine nuisance phase remains common to every branch, while a nonlinear Kerr term supplies an observable relative phase. In Watrous §2.3.1 the resulting measurement gives a classical outcome, and §3.1.2 provides the discrimination language for a converse on global estimates. Use the two explicit Fock tuples in the [Kerr application](../science/affine_kerr_application.md) to compute the common nuisance phase and the relative Kerr phase.

@@ -21,7 +21,7 @@ The first ten milestones build the channel, fidelity criterion and counting tool
 
 | ID | Central question | Understanding target and connection | Depends on | Read |
 | --- | --- | --- | --- | --- |
-| M11 | Which superpositions remove both phases exactly? | Work through the four-slot pair and identify why equal weight and equal position sum both matter. | M03–M05 | [Watrous bridge](anchor-and-bridge.md), [Coding proof](../science/coding.md) |
+| M11 | Which superpositions remove both phases exactly? | Work through the four-slot pair and identify why equal weight and equal position sum both matter. Then check the same two constraints for the Fock pair. | M03–M05 | [Watrous bridge](anchor-and-bridge.md), [Coding proof](../science/coding.md), [Kerr application](../science/affine_kerr_application.md) |
 | M12 | Why does a fixed error tolerance permit more strings? | Replace a single position sum with a narrow band and bound the worst relative phase across it. | M04, M10–M11 | [Coding proof](../science/coding.md) |
 | M13 | How many logical basis states fit in the band? | Use fixed-weight local counting to relate band width, central shell size and code dimension. | M08–M09, M12 | [Coding proof](../science/coding.md) |
 | M14 | Can a code preserve coherence for every logical input? | Express the decoded reference fidelity as an average over all pairs, weighted by the logical basis probabilities. | M04–M05, M12 | [Coding proof](../science/coding.md) |
