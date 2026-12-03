@@ -2,7 +2,7 @@
 
 ## Model and result
 
-There are $`n`$ qubit slots, with equally spaced, known slot labels $`j=1,\ldots,n`$. The unitary on slot $`j`$ is $`\operatorname{diag}(1,e^{i(\theta+j\omega)})`$. Here $`\theta`$ is an unknown phase in radians and $`\omega`$ is the phase increment in radians per slot. For a physical detuning $`\Delta f`$ in cycles per unit time and slot spacing $`\Delta t`$, $`\omega=2\pi\Delta f\,\Delta t`$. The model describes a fixed detuning within a block, with no loss or other noise.
+There are $`n`$ qubit slots, with equally spaced, known slot labels $`j=1,\ldots,n`$. The unitary on slot $`j`$ is $`\mathrm{diag}(1,e^{i(\theta+j\omega)})`$. Here $`\theta`$ is an unknown phase in radians and $`\omega`$ is the phase increment in radians per slot. For a physical detuning $`\Delta f`$ in cycles per unit time and slot spacing $`\Delta t`$, $`\omega=2\pi\Delta f\,\Delta t`$. The model describes a fixed detuning within a block, with no loss or other noise.
 
 An encoder maps an $`M`$-dimensional logical input to the $`n`$ carriers. A decoder acts jointly on the received block. Both are arbitrary completely positive trace-preserving maps and may use local ancillas. There is no preshared entanglement, external phase reference, side channel, or feedback to the sender during the block. Every carrier is counted, including any carrier the encoder assigns to a pilot. The phases are independent of the input. To define the fidelity, prepare a maximally entangled state $`\Phi_M`$ on the logical input and an untouched reference. The entanglement transmission fidelity is the overlap of the final reference and logical output state with $`\Phi_M`$.
 
@@ -76,7 +76,7 @@ For a Schur channel $`\mathcal N`$ with $`\mathcal N(|x\rangle\langle y|)=G_{xy}
 The first step is the triangle inequality on the expansion into tensor products of rank-one matrices. A factor $`|v_x\rangle\langle v_y|`$ has trace norm $`\|v_x\|\|v_y\|`$, which transposition preserves. The second step is the Rayleigh bound for the real symmetric $`A`$, since $`\sum_x\|v_x\|^2=1`$. By convexity the estimate applies to mixed states, including the output of any encoder. A trace-preserving completely positive decoder acts on the other tensor factor and contracts the trace norm of Hermitian operators, so it preserves this upper bound. The maximal entanglement test then gives
 ```math
 F_{\rm e}
-=\operatorname{tr}\bigl(\Phi_M^{T_R}\rho^{T_R}\bigr)
+=\mathrm{tr}\bigl(\Phi_M^{T_R}\rho^{T_R}\bigr)
 \le \|\Phi_M^{T_R}\|_\infty\,\|\rho^{T_R}\|_1
 \le \frac{\lambda_{\max}(A)}{M}.
 ```
@@ -98,14 +98,14 @@ where the last inequality follows by comparing the positive-index sum with a Gau
 A code that works uniformly in the bounded model also succeeds on each probability mixture supported within that model, because overlap with $`\Phi_M`$ is linear in the decoded state. For $`\sigma>0`$ use a uniform common phase and draw $`\omega`$ as the sum of two independent uniforms on $`[-\sigma/2,\sigma/2]`$. This is supported in $`[-\sigma,\sigma]`$ and gives the nonnegative Gram entries
 ```math
 G_{xy}=\boldsymbol 1_{\{W(x)=W(y)\}}
-       \operatorname{sinc}^2\!\bigl(\sigma(S(x)-S(y))/2\bigr),
-\qquad \operatorname{sinc}(t)=\frac{\sin t}{t}
+       \mathrm{sinc}^2\!\bigl(\sigma(S(x)-S(y))/2\bigr),
+\qquad \mathrm{sinc}(t)=\frac{\sin t}{t}
 ```
-with $`\operatorname{sinc}(0)=1`$. Its integer row sum over the position differences is $`O(1+\sigma^{-1})`$, by summing the bound $`\min\{1,4/(\sigma r)^2\}`$ for $`r\ne0`$. The same two row bounds apply. At $`\sigma=0`$ the uniform common phase leaves the Hamming-weight blocks and the $`d_w`$ bound suffices.
+with $`\mathrm{sinc}(0)=1`$. Its integer row sum over the position differences is $`O(1+\sigma^{-1})`$, by summing the bound $`\min\{1,4/(\sigma r)^2\}`$ for $`r\ne0`$. The same two row bounds apply. At $`\sigma=0`$ the uniform common phase leaves the Hamming-weight blocks and the $`d_w`$ bound suffices.
 
 ## Zero error
 
-Let $`P_{w,s}`$ project onto the joint eigenspace with $`W=w`$ and $`S=s`$. For positive $`\sigma`$, the Gaussian mixture has a Kraus span equal to $`\operatorname{span}\{P_{w,s}\}`$. One way to see this is to group the distinct phase factors by $`(w,s)`$. The finite Gram matrix of the functions $`e^{i(w\theta+s\omega)}`$ is positive definite: different weights are orthogonal under the common phase average, and for each weight a nonzero trigonometric polynomial in $`\omega`$ cannot vanish on an interval. The Gaussian slope has positive density on intervals. The same argument applies to the compactly supported triangular slope mixture used in the bounded converse.
+Let $`P_{w,s}`$ project onto the joint eigenspace with $`W=w`$ and $`S=s`$. For positive $`\sigma`$, the Gaussian mixture has a Kraus span equal to $`\mathrm{span}\{P_{w,s}\}`$. One way to see this is to group the distinct phase factors by $`(w,s)`$. The finite Gram matrix of the functions $`e^{i(w\theta+s\omega)}`$ is positive definite: different weights are orthogonal under the common phase average, and for each weight a nonzero trigonometric polynomial in $`\omega`$ cannot vanish on an interval. The Gaussian slope has positive density on intervals. The same argument applies to the compactly supported triangular slope mixture used in the bounded converse.
 
 Write the encoder's Kraus operators as $`E_a`$. If the composition of the encoder and the channel is exactly reversible on the logical space, Knill–Laflamme applies to it. Its Kraus span includes every $`P_{w,s}E_a`$. In particular,
 ```math
