@@ -1,5 +1,7 @@
 # Encoding a single block with unknown detuning
 
+The [polynomial-drift account](polynomial-drift.md) extends the redundancy theorem and arbitrary-code converse to any fixed polynomial degree; this page develops the affine case and its sharper specific counting estimate.
+
 ## Model and result
 
 There are $`n`$ qubit slots, with equally spaced, known slot labels $`j=1,\ldots,n`$. The unitary on slot $`j`$ is $`\mathrm{diag}(1,e^{i(\theta+j\omega)})`$. Here $`\theta`$ is an unknown phase in radians and $`\omega`$ is the phase increment in radians per slot. For a physical detuning $`\Delta f`$ in cycles per unit time and slot spacing $`\Delta t`$, $`\omega=2\pi\Delta f\,\Delta t`$. The model describes a fixed detuning within a block, with no loss or other noise.
@@ -62,7 +64,7 @@ with a fixed sufficiently small $`c_0\gt 0`$ and the usual infinite-width conven
 
 The common phase acts as a scalar on all codewords. For any two of them, $`|S(x)-S(y)|\le L-1`$. If $`\sigma\gt 0`$, the choice of $`L`$ ensures $`\sigma|S(x)-S(y)|\le\sqrt{2\varepsilon}`$. Under the bounded criterion, the real part of the coherence factor $`e^{i\omega(S(x)-S(y))}`$ is at least $`1-\varepsilon`$ by $`\cos t\ge1-t^2/2`$. Averaging over a mean-zero Gaussian of variance $`\sigma^2`$ gives the same estimate from the cosine inequality. For $`\sigma=0`$ every factor is one.
 
-For any purified logical input let $`p_x`$ be its populations in the codeword basis. The entanglement fidelity after reversing the encoding is the sum of the coherence factors weighted by $`p_xp_y`$. Because the real parts are at least $`1-\varepsilon`$, the fidelity is at least $`1-\varepsilon`$. The central shell estimate and the definition of $`L`$ now give the lower bound uniformly in $`\sigma`$. The case of finitely many small $`n`$ can be absorbed into the comparison constants.
+For any purified logical input let $`p_x`$ be its populations in the codeword basis. The entanglement fidelity after reversing the encoding is the sum of the coherence factors weighted by $`p_{x}p_{y}`$. Because the real parts are at least $`1-\varepsilon`$, the fidelity is at least $`1-\varepsilon`$. The central shell estimate and the definition of $`L`$ now give the lower bound uniformly in $`\sigma`$. The case of finitely many small $`n`$ can be absorbed into the comparison constants.
 
 The basis map has a concrete reversible implementation. Count the admissible completions after each prefix using a table indexed by the slot number, current weight, and current position sum. The entry is the sum of the entries for appending zero or one. With the prescribed interval as a terminal condition, lexicographic unranking selects each bit by comparing the logical index with the number of completions whose next bit is zero. Reversible ranking computes the inverse. The table has $`O(n^4)`$ entries of $`O(n)`$ bits and can be compiled into ordinary reversible lookup gates. Reversible computation and uncomputation clear the index and temporary registers in the forward encoding. This establishes a polynomial-size implementation without assuming QRAM. The fidelity proof applies directly to the encoded words.
 

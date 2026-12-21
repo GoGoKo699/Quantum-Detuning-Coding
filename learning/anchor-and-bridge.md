@@ -40,3 +40,9 @@ The manuscript supplies the channel, fidelity and norm vocabulary. The research 
 ## From exact cancellation to estimation
 
 Replace the binary slot labels by nonnegative photon occupations. Fix their total and time moment as in the four-slot qubit example. The affine nuisance phase remains common to every branch, while a nonlinear Kerr term supplies an observable relative phase. In Watrous §2.3.1 the resulting measurement gives a classical outcome, and §3.1.2 provides the discrimination language for a converse on global estimates. Use the two explicit Fock tuples in the [Kerr application](../science/affine_kerr_application.md) to compute the common nuisance phase and the relative Kerr phase.
+
+## From affine phase to chirp
+
+The phase can also contain $`\omega_2\binom{i}{2}`$ at slot $`i`$. Consider the eight-slot words `10010110` and `01101001`. Their occupied positions are respectively $`\{1,4,6,7\}`$ and $`\{2,3,5,8\}`$. Both have weight four, position sum eighteen and quadratic binomial moment forty-two. Consequently their span preserves a reference-entangled qubit exactly even with an arbitrary common phase, frequency offset and chirp.
+
+For a large block, $`T_j=\sum_i\binom{i}{j}x_i`$ has standard deviation of order $`n^{j+1/2}`$ under uniform words. A band containing many neighboring moment values trades dimension for phase error. The new [polynomial coding theorem](../science/polynomial-drift.md) proves that the tradeoff is optimal in order. The [lattice counting proof](../science/polynomial-moments.md) explains why broad concentration alone would not be enough for the converse: bounding the number of words of every exact charge vector requires controlling Fourier peaks. Watrous §2.2.2 and §4.1.3 supply the channel representation, and §3.3.2 supplies the same norm contraction used in the arbitrary-code proof.

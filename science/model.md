@@ -23,3 +23,7 @@ To test an $`M`$-dimensional code, prepare the logical register maximally entang
 The strings `1001` and `0110` have the same Hamming weight and position sum. Both acquire the same phase, so their two-dimensional span carries one logical qubit at zero error. For the pair `1001` and `1010` the weights agree and the position sums differ by one. Under Gaussian detuning, the coherence is multiplied by $`e^{-\sigma^2/2}`$, giving fidelity $`(1+e^{-\sigma^2/2})/2`$ for this two-dimensional code.
 
 The [coding theorem](coding.md) generalizes this distinction to all block lengths. The [critical regime](crossover.md) concerns one block while the detuning law scales with its length.
+
+## Beyond a constant frequency
+
+The [polynomial phase model](polynomial-drift.md) allows a frequency that changes across the slots and higher finite differences of phase. It keeps the same communication and fidelity conventions, but uses the additional occupation moments of the slot indices. The affine model in this page remains the degree-one case.
