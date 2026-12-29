@@ -35,7 +35,7 @@ For any joint set of polynomial phase coefficients at fixed degree, the [packing
 
 ## Affine drift and the critical window
 
-With only the frequency offset $`\omega_1`$ uncertain, the redundancy reduces to $`\max\{1/2,2-\beta_1\}\log_2 n+O_\varepsilon(1)`$. The [affine coding theorem](science/coding.md) gives uniform bounds even off the power-law scales. Its rank and unrank circuits use $`O(n^5)`$ elementary gates each under the stated all-to-all connectivity and hardwired table convention.
+With an unknown common phase and only the frequency offset $`\omega_1`$ uncertain, the redundancy reduces to $`\max\{1/2,2-\beta_1\}\log_2 n+O_\varepsilon(1)`$. The [affine coding theorem](science/coding.md) gives uniform bounds even off the power-law scales. Its rank and unrank circuits use $`O(n^5)`$ elementary gates each under the stated all-to-all connectivity and hardwired table convention.
 
 At the affine Gaussian scale $`\sigma=a n^{-3/2}`$, the optimal dimension divided by the middle-weight dimension converges to $`\Lambda(a)/\tau`$ for target entanglement fidelity $`0\lt\tau\le\Lambda(a)`$, where $`\Lambda(a)=2/(1+\sqrt{1+a^2/12})`$. A weighted encoder uses several distinguishable Hamming-weight sectors to reach the converse. The exact constant above that fidelity threshold remains open. The exact critical-window formula is not extended here to multiple uncertain coefficients.
 
