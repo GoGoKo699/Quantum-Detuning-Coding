@@ -9,3 +9,7 @@
 7. [Affine drift in Kerr estimation](affine_kerr_application.md) transfers the two exact cancellation constraints to a fixed-photon probe.
 
 See [related work](../references/RELATED_WORK.md) for the source of inherited arguments and [verification](../verification/README.md) for the finite checks.
+
+## When drift coefficients are correlated
+
+For any joint set of polynomial phase coefficients at fixed degree, the [packing law](extension.md) gives redundancy log₂ K up to a bounded term at fixed entanglement error. K counts distinguishable patterns at the resolution of the block. A random partition of the binary strings supplies the encoder.
