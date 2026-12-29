@@ -36,3 +36,7 @@ It compares the full moment-count dynamic program with explicit words through de
 At nine slots it selects a simultaneous band for ten coefficient-width cases, including zero widths, a missing intermediate degree and different active subsets. It verifies both basis-map directions and invalid words, checks the pairwise coherence lower bound under Gaussian widths and bounded coefficient corners, and checks the upper row-sum inequality for Gaussian and triangular laws. The worst-case box guarantee for interior coefficients follows from the analytical total-phase bound; corner tests alone would not prove it. Exact rational tests verify the finite-difference identity and energy inequality in 580 cases.
 
 The finite checks do not establish the sharp asymptotics, the arbitrary-CPTP converse, or actual laboratory fidelity; those claims and their assumptions are in the [polynomial coding theorem](../science/polynomial-drift.md) and [uniform lattice count](../science/polynomial-moments.md).
+
+## When drift coefficients are correlated
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

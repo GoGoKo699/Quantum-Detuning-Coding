@@ -27,6 +27,12 @@ M_0^*\sim\frac{192\sqrt{15}}{(2\pi)^{3/2}}\frac{2^n}{n^{9/2}}.
 
 [Joint moment counts and the lattice local limit](science/polynomial-moments.md) derive the leading constant and the uniform counts used by the converse.
 
+## When drift coefficients are correlated
+
+For any joint set of polynomial phase coefficients at fixed degree, the [packing law](science/extension.md) gives redundancy log₂ K up to a bounded term at fixed entanglement error. K counts distinguishable patterns at the resolution of the block. A random partition of the binary strings supplies the encoder.
+
+[Worked exercise](learning/milestones.md) · [Finite check](verification/check_extension.py)
+
 ## Affine drift and the critical window
 
 With only the frequency offset $`\omega_1`$ uncertain, the redundancy reduces to $`\max\{1/2,2-\beta_1\}\log_2 n+O_\varepsilon(1)`$. The [affine coding theorem](science/coding.md) gives uniform bounds even off the power-law scales. Its rank and unrank circuits use $`O(n^5)`$ elementary gates each under the stated all-to-all connectivity and hardwired table convention.

@@ -41,3 +41,9 @@ The first ten milestones build the channel, fidelity criterion and counting tool
 | M28 | What can the whole middle-weight sector achieve there? | Compute the limiting fidelity from two independent draws of the normalized position sum and compare it with restricting the sector to a band. | M14, M27 | [Critical regime](../science/crossover.md) |
 | M29 | Which part of the critical converse can be evaluated explicitly? | Connect shell aggregation to the Gaussian integral operator and use its positive eigenfunction to read off the limiting transposition bound. | M19–M21, M27 | [Critical regime](../science/crossover.md) |
 | M30 | How does one block carry a label for its own compression branch? | Read out the weight without resolving the transmitted amplitudes within that sector. Explain how column normalization makes the multi-sector encoder trace preserving, and locate the fidelity range where it reaches the converse. | M06, M14, M20, M27–M29 | [Critical regime](../science/crossover.md) |
+
+## Apply the final milestone
+
+**Two or a continuum?** Compare phases 0 and π with all phases in between, allowing only the common phase to drift. Even parity removes the binary choice at a cost of one bit. Filling in the interval creates order √n separated phases, hence a cost of half a logarithm. The two sets have identical endpoint widths.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
