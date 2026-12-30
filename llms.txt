@@ -21,3 +21,9 @@ For any joint set of polynomial phase coefficients at fixed degree, the [packing
 - Derivation and limits — science/extension.md
 - Worked exercise — learning/milestones.md
 - Numerical checks — verification/check_extension.py
+
+## One recovery for every input and every drift
+
+[Result, assumptions and limitations](science/uniform-protection.md) · [Worked question](learning/README.md) · [Finite check](verification/check_uniform_protection.py)
+
+Pair each even-weight word with an odd-weight word and allow common phases zero and π. Swap two words to create two exceptional pairs. Which two-label superposition detects the defect, and what would a uniform Bell test see?

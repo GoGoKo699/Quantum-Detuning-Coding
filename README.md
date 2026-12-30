@@ -43,6 +43,10 @@ At the affine Gaussian scale $`\sigma=a n^{-3/2}`$, the optimal dimension divide
 
 The same two conserved occupation moments cancel affine phase drift in a train of Kerr queries. [Kerr Phase Query Thresholds](https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/main/science/affine_phase_drift.md) uses this cancellation to estimate the nonlinear phase with five forward calls. The [Kerr application](science/affine_kerr_application.md) shows how the qubit constraints transfer to the optical experiment.
 
+## One recovery for every input and every drift
+
+Requiring a small diamond distance for every allowed polynomial drift costs only a bounded number of additional qubits at fixed tolerance. A single decoder can preserve coherent superpositions of all the encoded words, even for drift sets containing many separated clusters. [Proof and example](science/uniform-protection.md)
+
 ## Read and reproduce
 
 - [Single-block model](science/model.md) and [science map](science/README.md)
